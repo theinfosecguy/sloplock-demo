@@ -1,0 +1,14 @@
+{
+  "name": "sloplock-demo",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Minimal demo for the SlopLock GitHub Action.",
+  "type": "module",
+  "license": "MIT",
+  "scripts": {
+    "test": "node -e \"console.log('sloplock demo package ok')\""
+  },
+  "dependencies": {
+    "lodash": "^4.17.21"
+  }
+}
